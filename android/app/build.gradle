@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.taozhi.examtoday'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.taozhi.examtoday'
+        minSdk 24
+        targetSdk 34
+        versionCode 71
+        versionName '0.7.1'
+    }
+
+    signingConfigs {
+        // 便携版用 debug 签名，可直接安装；正式上架需换成自己的发布签名
+        portable {
+            storeFile file("${System.getProperty('user.home')}/.android/debug.keystore")
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.portable
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

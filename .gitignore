@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名与密钥（切勿提交）
+*.keystore
+*.jks
+keystore.properties
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# 本地构建产物（APK 走 Release 附件，不进仓库）
+*.apk
+
+# 内部发布清单（只留本地，不进公开仓库）
+发布清单.md
