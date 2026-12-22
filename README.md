@@ -2,6 +2,8 @@
 
 ![今日报名考图标](icon-512.png)
 
+**在线体验（网页版）**：[taozhi.us.ci/tools/exam](https://taozhi.us.ci/tools/exam/) · [GitHub Pages 镜像](https://yoyoyxhqc.github.io/exam-today/) · [安卓 APK 下载](https://github.com/yoyoyxhqc/exam-today/releases/latest)
+
 一个单文件、零后端的考试报名信息聚合工具：把 66 项常见考试的报名时间、考试时间、报考条件、科目、费用、准考证与成绩节点整理在一页里，按最近节点排序，附官方来源链接。
 
 ![首页](screenshots/home.png)
